@@ -1,7 +1,7 @@
 /* Offline-Speicher (Service Worker) für Hantelbuch.
    Die App-Dateien werden beim Installieren gespeichert, damit die App auch ohne Internet startet.
    Bei jeder neuen Version VERSION erhöhen – das Build-Skript setzt sie automatisch. */
-const VERSION = '20261125-194113';
+const VERSION = '20261206-090854';
 const CACHE = 'hantelbuch-' + VERSION;
 const FILES = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png'];
